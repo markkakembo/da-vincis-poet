@@ -1,0 +1,29 @@
+{
+  "all_pairs": {
+    "candidates": 20,
+    "coverage": 1.0,
+    "lift": 5.0,
+    "positives": 2,
+    "prevalence": 0.1,
+    "recall": 1.0,
+    "retrieved_ap": 0.5
+  },
+  "tf_only": {
+    "candidates": 4,
+    "coverage": 1.0,
+    "lift": 1.0,
+    "positives": 2,
+    "prevalence": 0.5,
+    "recall": 1.0,
+    "retrieved_ap": 0.5
+  },
+  "truncated": {
+    "candidates": 20,
+    "coverage": 0.05,
+    "lift": 5.0,
+    "positives": 2,
+    "prevalence": 0.1,
+    "recall": 0.5,
+    "retrieved_ap": 0.5
+  }
+}
